@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="100%" stop-color="#0b132b"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="50%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <!--
+    Maskable icon: background MUST bleed to all 4 corners (no rounded rect).
+    Safe zone is the inner circle with radius = 40% of icon size = 204.8px centered.
+    All meaningful content (border ring + text) is kept within the safe circle (r≈205).
+  -->
+  <!-- Full bleed background — square, no rounding, covers entire 512×512 -->
+  <rect x="0" y="0" width="512" height="512" fill="url(#bg)"/>
+  <!-- Gradient border ring — contained well within safe zone -->
+  <rect x="102" y="102" width="308" height="308" rx="62" fill="none" stroke="url(#border)" stroke-width="16"/>
+  <!-- PK text centered, scaled to fit within safe zone -->
+  <text x="256" y="306" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="148" fill="url(#textGrad)" text-anchor="middle">PK</text>
+</svg>

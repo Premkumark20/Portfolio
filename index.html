@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prem Kumar K | Full Stack Developer | Portfolio</title>
+  <meta name="description"
+    content="Portfolio of Prem Kumar K, Full Stack Developer specializing in Python, React, FastAPI, SQL, and Cloud Computing." />
+  <meta name="author" content="Prem Kumar K" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="google-site-verification" content="_9zGpK4Ym7A-A7OQRobFfTRPuOmeCP7F9aCqOSUlM0s" />
+  <meta name="keywords"
+    content="Prem Kumar K, Prem Kumar Portfolio, Full Stack Developer, Computer Science, Cloud Computing, Python, React, FastAPI, SQL, SRM Institute" />
+  <link rel="canonical" href="https://pkportfolioapp.netlify.app/" />
+
+  <!-- Premium PK Emblem Favicon & Separate Main/Admin PWAs -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link id="app-manifest" rel="manifest" href="/site.webmanifest">
+  <script>
+    (function () {
+      try {
+        var el = document.getElementById('app-manifest');
+        if (el && window.location.pathname.indexOf('/admin') === 0) {
+          el.setAttribute('href', '/admin.webmanifest');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="apple-touch-icon" href="/icon-any.svg">
+  <meta name="theme-color" content="#050816">
+
+  <meta property="og:title" content="Prem Kumar K | Full Stack Developer | Portfolio" />
+  <meta property="og:description"
+    content="Portfolio showcasing full stack web development, Python backend systems, FastAPI REST APIs, database engineering, and cloud computing projects." />
+  <meta property="og:type" content="profile" />
+  <meta property="og:url" content="https://pkportfolioapp.netlify.app/" />
+  <meta property="og:site_name" content="Prem Kumar K Portfolio" />
+  <meta property="og:image" content="https://pkportfolioapp.netlify.app/images/profile.jpg" />
+  <meta property="og:image:alt" content="Prem Kumar K - Full Stack Developer" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Prem Kumar K | Full Stack Developer | Portfolio" />
+  <meta name="twitter:description"
+    content="Portfolio showcasing full stack web development, Python backend systems, FastAPI REST APIs, database engineering, and cloud computing projects." />
+  <meta name="twitter:image" content="https://pkportfolioapp.netlify.app/images/profile.jpg" />
+
+  <!-- GitHub Pages SPA routing script -->
+  <script type="text/javascript">
+    // Single Page Apps for GitHub Pages
+    (function (l) {
+      if (l.search[1] === '/') {
+        var decoded = l.search.slice(1).split('&').map(function (s) {
+          return s.replace(/~and~/g, '&')
+        }).join('?');
+        window.history.replaceState(null, null,
+          l.pathname.slice(0, -1) + decoded + l.hash
+        );
+      }
+    }(window.location))
+  </script>
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+
+</html>

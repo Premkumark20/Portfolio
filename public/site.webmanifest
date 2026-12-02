@@ -1,0 +1,26 @@
+{
+  "id": "/",
+  "name": "Prem Kumar K – Portfolio",
+  "short_name": "PK Portfolio",
+  "description": "Portfolio of Prem Kumar K, Full Stack Developer specializing in Python, React, FastAPI, SQL, and Cloud Solutions.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#050816",
+  "theme_color": "#050816",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-any.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
