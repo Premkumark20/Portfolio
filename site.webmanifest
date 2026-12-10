@@ -1,8 +1,8 @@
 {
   "id": "/",
-  "name": "Prem Kumar K – Portfolio",
+  "name": "Prem Kumar K Portfolio | Full Stack Developer",
   "short_name": "PK Portfolio",
-  "description": "Portfolio of Prem Kumar K, Full Stack Developer specializing in Python, React, FastAPI, SQL, and Cloud Solutions.",
+  "description": "Portfolio of Prem Kumar K, SRM student and full-stack developer specializing in Python, React, FastAPI, Flask, SQL, and cloud technologies.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

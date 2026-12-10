@@ -1,33 +1,38 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Primary SEO -->
   <title>PREM KUMAR K | Full Stack Developer | Portfolio</title>
   <meta name="description" content="I build secure, scalable, and modern web applications using Python, React, FastAPI, Flask, and cloud technologies. I enjoy creating AI-powered solutions, backend systems, and responsive user experiences for businesses and startups." />
   <meta name="author" content="Prem Kumar K" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="google-site-verification" content="_9zGpK4Ym7A-A7OQRobFfTRPuOmeCP7F9aCqOSUlM0s" />
+
+  <!-- Relevant search terms; keep page content naturally aligned with these topics -->
   <meta name="keywords" content="PREM KUMAR K, PREM KUMAR K portfolio, PREM KUMAR K developer, Full Stack Developer, Specializing In Cloud Computing, Python, React, FastAPI, Flask, Java, JavaScript, SQL, HTML, CSS, Bootstrap, Responsive Design, Tailwind CSS, REST APIs, RBAC" />
+
   <link rel="canonical" href="https://pkportfolioapp.netlify.app/" />
 
-  <!-- Premium PK Emblem Favicon & Separate Main/Admin PWAs -->
-  <link rel="icon" type="image/svg+xml" href="/Portfolio/favicon.svg">
-  <link id="app-manifest" rel="manifest" href="/Portfolio/site.webmanifest">
+  <!-- Favicon and PWA -->
+  <link rel="icon" type="image/svg+xml" href="/Portfolio/favicon.svg" />
+  <link id="app-manifest" rel="manifest" href="/Portfolio/site.webmanifest" />
   <script>
     (function () {
       try {
-        var el = document.getElementById('app-manifest');
-        if (el && window.location.pathname.indexOf('/admin') === 0) {
-          el.setAttribute('href', '/admin.webmanifest');
+        var el = document.getElementById("app-manifest");
+        if (el && window.location.pathname.indexOf("/admin") === 0) {
+          el.setAttribute("href", "/admin.webmanifest");
         }
       } catch (e) {}
     })();
   </script>
-  <link rel="apple-touch-icon" href="/Portfolio/icon-any.svg">
-  <meta name="theme-color" content="#050816">
+  <link rel="apple-touch-icon" href="/Portfolio/icon-any.svg" />
+  <meta name="theme-color" content="#050816" />
 
+  <!-- Open Graph -->
   <meta property="og:title" content="PREM KUMAR K | Full Stack Developer | Portfolio" />
   <meta property="og:description" content="I build secure, scalable, and modern web applications using Python, React, FastAPI, Flask, and cloud technologies. I enjoy creating AI-powered solutions, backend systems, and responsive user experiences for businesses and startups." />
   <meta property="og:type" content="profile" />
@@ -36,24 +41,78 @@
   <meta property="og:image" content="https://pkportfolioapp.netlify.app/images/profile.jpg" />
   <meta property="og:image:alt" content="PREM KUMAR K - Full Stack Developer" />
 
+  <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="PREM KUMAR K | Full Stack Developer | Portfolio" />
   <meta name="twitter:description" content="I build secure, scalable, and modern web applications using Python, React, FastAPI, Flask, and cloud technologies. I enjoy creating AI-powered solutions, backend systems, and responsive user experiences for businesses and startups." />
   <meta name="twitter:image" content="https://pkportfolioapp.netlify.app/images/profile.jpg" />
 
-  <!-- GitHub Pages SPA routing script -->
-  <script type="text/javascript">
-    // Single Page Apps for GitHub Pages
+  <!-- Structured data: Person and portfolio website -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://pkportfolioapp.netlify.app/#person",
+        "name": "Prem Kumar K",
+        "url": "https://pkportfolioapp.netlify.app/",
+        "jobTitle": "Full Stack Developer",
+        "description": "SRM student and full-stack developer interested in building modern web applications using Python, React, FastAPI, Flask, SQL, and cloud technologies.",
+        "affiliation": {
+          "@type": "EducationalOrganization",
+          "name": "SRM Institute of Science and Technology",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Chennai",
+            "addressRegion": "Tamil Nadu",
+            "addressCountry": "IN"
+          }
+        },
+        "knowsAbout": [
+          "Full-stack web development",
+          "Python",
+          "React",
+          "FastAPI",
+          "Flask",
+          "REST API development",
+          "SQL",
+          "Database development",
+          "Cloud computing",
+          "JavaScript",
+          "TypeScript",
+          "Artificial intelligence"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://pkportfolioapp.netlify.app/#website",
+        "url": "https://pkportfolioapp.netlify.app/",
+        "name": "Prem Kumar K Portfolio",
+        "description": "Portfolio of Prem Kumar K, Full Stack Developer and SRM Student.",
+        "publisher": {
+          "@id": "https://pkportfolioapp.netlify.app/#person"
+        },
+        "inLanguage": "en"
+      }
+    ]
+  }
+  </script>
+
+  <!-- GitHub Pages SPA routing compatibility -->
+  <script>
     (function (l) {
-      if (l.search[1] === '/') {
-        var decoded = l.search.slice(1).split('&').map(function (s) {
-          return s.replace(/~and~/g, '&')
-        }).join('?');
-        window.history.replaceState(null, null,
+      if (l.search[1] === "/") {
+        var decoded = l.search.slice(1).split("&").map(function (s) {
+          return s.replace(/~and~/g, "&");
+        }).join("?");
+        window.history.replaceState(
+          null,
+          null,
           l.pathname.slice(0, -1) + decoded + l.hash
         );
       }
-    }(window.location))
+    })(window.location);
   </script>
   <script type="module" crossorigin src="/Portfolio/assets/index-Ccr3GJEO.js"></script>
   <link rel="modulepreload" crossorigin href="/Portfolio/assets/vendor-react-Dw92OSzK.js">
@@ -67,5 +126,4 @@
   <div id="root"></div>
   <noscript><main><h1>PREM KUMAR K</h1><p>Full Stack Developer - Specializing In Cloud Computing</p><p>I build secure, scalable, and modern web applications using Python, React, FastAPI, Flask, and cloud technologies. I enjoy creating AI-powered solutions, backend systems, and responsive user experiences for businesses and startups.</p><p>Skills: Python, React, FastAPI, Flask, Java, JavaScript, SQL, HTML, CSS, Bootstrap, Responsive Design, Tailwind CSS, REST APIs, RBAC</p><ul><li><strong>Secure File Sharing System Using Blockchain &amp; ML</strong>: Developed a secure cloud storage platform using FastAPI integrating AES encryption, SHA-256 hashing, Ethereum blockchain, JWT authentication, Redis, PostgreSQL, MinIO, Docker, and machine learning-based anomaly detection for secure file management and real-time activity monitoring.</li><li><strong>AI-Based Crop Recommendation Platform (AgriSense)</strong>: Built an AI-powered agricultural platform integrating Google Gemini API for crop disease detection, multilingual recommendations, weather forecasting, marketplace features, and intelligent farming insights.</li><li><strong>RentyZone - Rental Management System</strong>: Built a full-stack rental management platform with tenant lifecycle management, automated billing, PDF invoice generation, secure authentication, responsive dashboards, and property management features.</li><li><strong>Trip Budget Management System</strong>: A comprehensive web-based application that allows users to plan trips by setting budgets, recording expenses, and tracking spending across categories to ensure cost-effective travel. Features real-time expense tracking and visual budget comparisons.</li><li><strong>Payroll Management System</strong>: A secure client-server Payroll Management System with role-based access for employees and administrators. Features attendance tracking, automated salary generation, and comprehensive payroll report generation.</li><li><strong>ATM Banking Application</strong>: ATM Banking mobile application built with Python and Kivy GUI, powered by an embedded Private SQLite database (atm.db). No external database servers (like MySQL) are required—the application runs 100% self-contained on Android Devices.</li></ul></main></noscript>
 </body>
-
 </html>
