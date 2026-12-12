@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">
+  <!-- Monochrome alpha-mask PK silhouette on transparent background for Android notification badge -->
+  <path
+    d="M16 20h18c9.9 0 16 5.6 16 14.5S43.9 49 34 49H26v27H16V20zm10 9v11.5h7.6c4.2 0 6.8-2.1 6.8-5.75S37.8 29 33.6 29H26zM56 20h10v24l15.5-24H92L75.5 45.2 92 76H80.8L68.6 52.8 66 56.8V76H56V20z"
+    fill="#ffffff"
+  />
+</svg>

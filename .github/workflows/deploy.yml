@@ -1,0 +1,49 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [ main ]   # trigger when main is updated
+  workflow_dispatch:
+
+permissions:
+  contents: write        # allow pushing to gh-pages
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout
+      uses: actions/checkout@v4
+
+    - name: Setup pnpm
+      uses: pnpm/action-setup@v4
+      with:
+        version: 9
+
+    - name: Setup Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: '22'
+        cache: 'pnpm'
+
+    - name: Install dependencies
+      run: pnpm install --no-frozen-lockfile
+
+    - name: Build
+      run: pnpm run build:gh-pages
+      env:
+        VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL || vars.VITE_SUPABASE_URL }}
+        VITE_SUPABASE_ANON_KEY: ${{ secrets.VITE_SUPABASE_ANON_KEY || vars.VITE_SUPABASE_ANON_KEY }}
+        VITE_ADMIN_USERNAME: ${{ secrets.VITE_ADMIN_USERNAME || vars.VITE_ADMIN_USERNAME }}
+        VITE_ADMIN_PASSWORD: ${{ secrets.VITE_ADMIN_PASSWORD || vars.VITE_ADMIN_PASSWORD }}
+        VITE_MASTER_ADMIN_USERNAME: ${{ secrets.VITE_MASTER_ADMIN_USERNAME || vars.VITE_MASTER_ADMIN_USERNAME }}
+        VITE_MASTER_ADMIN_PASSWORD: ${{ secrets.VITE_MASTER_ADMIN_PASSWORD || vars.VITE_MASTER_ADMIN_PASSWORD }}
+        VITE_TEMP_CRED_KEY: ${{ secrets.VITE_TEMP_CRED_KEY || vars.VITE_TEMP_CRED_KEY }}
+
+    - name: Deploy to gh-pages branch
+      uses: peaceiris/actions-gh-pages@v3
+      with:
+        github_token: ${{ secrets.GITHUB_TOKEN }}
+        publish_dir: ./dist
+        publish_branch: gh-pages

@@ -1,0 +1,26 @@
+{
+  "id": "/admin",
+  "name": "PK Portfolio – Admin",
+  "short_name": "PK Admin",
+  "description": "Portfolio Admin Dashboard for managing portfolio content, media, and temporary sharing passes.",
+  "start_url": "/admin",
+  "scope": "/admin",
+  "display": "standalone",
+  "background_color": "#050816",
+  "theme_color": "#050816",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-any.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

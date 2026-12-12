@@ -1,0 +1,53 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+.env
+.env.local
+.env.*.local
+public/*
+!public/images/
+public/images/*
+!public/images/profile.jpg
+!public/robots.txt
+!public/sitemap.xml
+!public/_redirects
+!public/favicon.svg
+!public/icon-any.svg
+!public/icon-maskable.svg
+!public/badge-icon.svg
+!public/site.webmanifest
+!public/admin.webmanifest
+!public/sw.js
+!public/admin-sw.js
+!public/404.html
+*.csv
+Global Requirements.txt
+src/assets/
+src/data/defaultPortfolioCsv.ts
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Local Netlify folder
+.netlify
+
+# Vite timestamp files
+*.timestamp-*.mjs
